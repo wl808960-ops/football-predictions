@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>موقع توقعات المباريات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>⚽ موقع توقعات المباريات</h1>
+
+  <!-- إدخال توقع -->
+  <section>
+    <h2>إدخال توقع جديد</h2>
+    <form id="predictionForm">
+      <input type="text" id="username" placeholder="اسمك" required>
+      <input type="text" id="match" placeholder="اسم المباراة (مثال: ريال مدريد × برشلونة)" required>
+      <input type="text" id="prediction" placeholder="توقع النتيجة (مثال: 2-1)" required>
+      <button type="submit">إضافة التوقع</button>
+    </form>
+  </section>
+
+  <!-- إدخال النتيجة النهائية -->
+  <section>
+    <h2>إدخال النتيجة النهائية</h2>
+    <form id="resultForm">
+      <input type="text" id="resultMatch" placeholder="اسم المباراة" required>
+      <input type="text" id="finalResult" placeholder="النتيجة النهائية (مثال: 2-1)" required>
+      <button type="submit">تحديث النتائج</button>
+    </form>
+  </section>
+
+  <!-- جدول التوقعات -->
+  <section>
+    <h2>جدول التوقعات</h2>
+    <table id="predictionsTable">
+      <thead>
+        <tr>
+          <th>المستخدم</th>
+          <th>المباراة</th>
+          <th>التوقع</th>
+          <th>النقاط</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- الترتيب -->
+  <section>
+    <h2>جدول الترتيب</h2>
+    <table id="rankingTable">
+      <thead>
+        <tr>
+          <th>المركز</th>
+          <th>المستخدم</th>
+          <th>النقاط</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <!-- زر إعادة تعيين البيانات -->
+  <section>
+    <h2>لوحة الإدارة</h2>
+    <button id="resetButton">🔄 إعادة تعيين كل البيانات</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
